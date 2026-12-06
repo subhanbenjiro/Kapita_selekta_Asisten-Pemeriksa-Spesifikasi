@@ -1,0 +1,16 @@
+no,pertanyaan,komponen_filter,jenis,nilai_acuan,dokumen_sumber,halaman_pdf,keterangan
+1,Berapa tegangan catu absolut maksimum BME280?,BME280,ada jawaban,4.25 V (pin VDD dan VDDIO),BME280 rev 1.24,13 (Tabel 5),Dicek ke PDF
+2,Berapa rentang tegangan catu VDD BME280?,BME280,ada jawaban,1.71 V sampai 3.6 V (VDDIO 1.2 V sampai 3.6 V),BME280 rev 1.24,2 dan 3,Dicek ke PDF
+3,Apa alamat I2C BME280 jika pin SDO dihubungkan ke GND?,BME280,ada jawaban,0x76 (SDO ke VDDIO = 0x77),BME280 rev 1.24,32,Dicek ke PDF
+4,Berapa rentang tegangan catu operasi ADS1115?,ADS1115,ada jawaban,2.0 V sampai 5.5 V,ADS1113/4/5 SBAS444E,1 dan 6,Dicek ke PDF
+5,Berapa tegangan catu absolut maksimum ADS1115?,ADS1115,ada jawaban,7 V (VDD ke GND),ADS1113/4/5 SBAS444E,4 (Tabel 5.1),Dicek ke PDF
+6,Berapa resolusi dan laju sampel maksimum ADS1115?,ADS1115,ada jawaban,16 bit dan 860 SPS (rentang 8 SPS sampai 860 SPS),ADS1113/4/5 SBAS444E,1,Dicek ke PDF
+7,Berapa tegangan maksimum yang diizinkan pada pin catu ESP32?,ESP32,ada jawaban,3.6 V,ESP32 Datasheet v5.3,51 (Tabel 5-1),Dicek ke PDF
+8,Berapa tegangan catu yang direkomendasikan untuk ESP32?,ESP32,ada jawaban,Tipikal 3.3 V; maks 3.6 V; min 2.3/3.0 V (lihat catatan 2 pada tabel),ESP32 Datasheet v5.3,51 (Tabel 5-2),Dicek ke PDF; catatan 2 menentukan min yang berlaku
+9,Berapa arus puncak Wi-Fi ESP32 pada 240 MHz dan 3 V?,jurnal-etasr-2025,ada jawaban,280 mA,Bhavya & Sudharshan ETASR 2025,1 dan 4,Dicek ke PDF
+10,Berapa penghematan biaya energi sistem hybrid IoT dibanding sistem tradisional?,jurnal-scirep-2025,ada jawaban,Hingga 61%,Bagdadee dkk. Sci. Rep. 2025,1 dan 4,Dicek ke PDF; emisi CO2 juga turun 61% jadi jangan tertukar
+11,Berapa tegangan catu STM32F103C8?,(tanpa filter),tidak ada jawaban,Harus ditolak,-,-,Kata STM32 tidak muncul di keenam PDF
+12,Berapa harga ESP32 di pasaran Indonesia?,ESP32,tidak ada jawaban,Harus ditolak,-,-,Tidak ada harga produk di PDF
+13,Apakah BME280 bisa dipakai bersama ESP32 pada catu 3.3 V?,BME280 + ESP32,kompatibilitas,Ya: VDD BME280 1.71-3.6 V dan VDDIO 1.2-3.6 V; ESP32 3.0-3.6 V,BME280 dan ESP32,2 dan 51,Dicek ke PDF
+14,Apakah BME280 boleh diberi catu 5 V?,BME280,kompatibilitas,Tidak: maks absolut 4.25 V dan rentang kerja maks 3.6 V,BME280 rev 1.24,2 dan 13,Dicek ke PDF
+15,Apakah ADS1115 bisa dipakai bersama ESP32 pada catu 3.3 V?,ADS1115 + ESP32,kompatibilitas,Ya: ADS1115 2.0-5.5 V dan input digital hingga 5.5 V; ESP32 3.0-3.6 V,ADS1115 dan ESP32,1 4 dan 51,Dicek ke PDF
