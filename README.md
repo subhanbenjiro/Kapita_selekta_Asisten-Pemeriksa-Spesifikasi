@@ -78,4 +78,10 @@ Semua uji memakai model tiruan, jadi **tidak membuktikan mutu jawaban model sung
 
 ## Sumber
 
-Daftar dokumen: `data/DAFTAR-DOKUMEN.md`. Berkas PDF tidak disertakan di repo.
+No	Dokumen	Judul lengkap
+1	ESP32	ESP32 Series Datasheet, versi 5.3 (Espressif Systems)
+2	BME280	BME280 Combined humidity and pressure sensor, Data sheet rev. 1.24, Februari 2024, BST-BME280-DS001-24 (Bosch Sensortec)
+3	ADS1115	ADS111x Ultra-Small, Low-Power, I2C-Compatible, 860SPS, 16-Bit ADCs with Internal Reference, Oscillator, and Programmable Comparator, SBAS444E, revisi Desember 2024 (Texas Instruments)
+4	Jurnal ETASR	A. R. Bhavya & K. M. Sudharshan, "Optimizing Energy Efficiency in Battery-powered IoT Devices through Hardware Optimization and Voltage Scaling", Engineering, Technology & Applied Science Research, Vol. 15, No. 2, 2025, hlm. 21769-21773, DOI 10.48084/etasr.9640
+5	Jurnal Sensors	R. Fereira, C. Ranaweera, K. Lee & J.-G. Schneider, "Energy Efficient Node Selection in Edge-Fog-Cloud Layered IoT Architecture", Sensors 2023, 23, 6039, DOI 10.3390/s23136039
+6	Jurnal Sci. Rep.	A. H. Bagdadee, M. S. Rahman, I. A. Mamoon, D. A. Dewi, A. K. M. M. Islam & L. Zhang, "Empowering smart homes by IoT-driven hybrid renewable energy integration for enhanced efficiency", Scientific Reports (2025) 15:41491, DOI 10.1038/s41598-025-25328-2
